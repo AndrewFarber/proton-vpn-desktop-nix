@@ -2,9 +2,9 @@
   "aarch64-linux": {
     "debs": {
       "proton-vpn-gtk-app": {
-        "sha256": "f92cc6c7c4e826acde9d056b4c2e3912e5d49d0936d839d13e7d0ce3873bb0ba",
-        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-all/proton-vpn-gtk-app_4.21.0_all.deb",
-        "version": "4.21.0"
+        "sha256": "cbee03f3b505d7b4baf4e3c7524c67869a7b4eddc20cfff69dde0f85c1333cb8",
+        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-all/proton-vpn-gtk-app_4.22.0_all.deb",
+        "version": "4.22.0"
       },
       "python3-proton-core": {
         "sha256": "39548c7fdd9de286358a223b66860bfed98421382995ebf3842ffb456b96c03f",
@@ -17,9 +17,9 @@
         "version": "0.2.3"
       },
       "python3-proton-vpn-api-core": {
-        "sha256": "b7876f04d7f62b21db88ccb98c44657b7b9df328fa28c0af3925f0403c9b5c19",
-        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-arm64/python3-proton-vpn-api-core_6.3.0_arm64.deb",
-        "version": "6.3.0"
+        "sha256": "ff3640d7cbc9f1947d7840c085a17eb0c7a829fb41273adb272948891a39aae2",
+        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-arm64/python3-proton-vpn-api-core_7.0.0_arm64.deb",
+        "version": "7.0.0"
       },
       "python3-proton-vpn-local-agent": {
         "sha256": "9d682c6bc302b848d92ea45d876a5a5445e89a673986b489430bc28471822b69",
@@ -27,15 +27,15 @@
         "version": "1.6.3"
       }
     },
-    "timestamp": 1796635528,
-    "version": "4.21.0"
+    "timestamp": 1797321904,
+    "version": "4.22.0"
   },
   "x86_64-linux": {
     "debs": {
       "proton-vpn-gtk-app": {
-        "sha256": "f92cc6c7c4e826acde9d056b4c2e3912e5d49d0936d839d13e7d0ce3873bb0ba",
-        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-all/proton-vpn-gtk-app_4.21.0_all.deb",
-        "version": "4.21.0"
+        "sha256": "cbee03f3b505d7b4baf4e3c7524c67869a7b4eddc20cfff69dde0f85c1333cb8",
+        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-all/proton-vpn-gtk-app_4.22.0_all.deb",
+        "version": "4.22.0"
       },
       "python3-proton-core": {
         "sha256": "39548c7fdd9de286358a223b66860bfed98421382995ebf3842ffb456b96c03f",
@@ -48,9 +48,9 @@
         "version": "0.2.3"
       },
       "python3-proton-vpn-api-core": {
-        "sha256": "783ba3def52065c6e5c1617f3b2bff61baacebd6b0ccd6aa31202c4558a06efc",
-        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-amd64/python3-proton-vpn-api-core_6.3.0_amd64.deb",
-        "version": "6.3.0"
+        "sha256": "57e0205f006d7c16cd5636ab3b01b39c06c0413591c2574a22c4918a77d13fdc",
+        "url": "https://repo.protonvpn.com/debian/dists/stable/main/binary-amd64/python3-proton-vpn-api-core_7.0.0_amd64.deb",
+        "version": "7.0.0"
       },
       "python3-proton-vpn-local-agent": {
         "sha256": "dab3a51bf8fe97116a284ba2f143ac5a904a0305ace8e319c051800244129bb5",
@@ -58,7 +58,7 @@
         "version": "1.6.3"
       }
     },
-    "timestamp": 1796635528,
-    "version": "4.21.0"
+    "timestamp": 1797321904,
+    "version": "4.22.0"
   }
 }
